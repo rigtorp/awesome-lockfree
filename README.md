@@ -19,6 +19,7 @@ A collection of resources on wait-free and lock-free programming.
 * [liblfds](https://liblfds.org/) - portable, license-free, lock-free data structure library written in C.
 * [xenium](https://github.com/mpoeter/xenium) - A C++ library providing various concurrent data structures and reclamation schemes.
 * [lockfree](https://github.com/DNedic/lockfree) - A collection of lock-free data structures written in standard C++11. Configurable and embedded friendly.
+* [shmring](https://github.com/oguzhankynk/shmring) - Lock-free and wait-free queues for C++17 over POSIX shared memory (SPSC, MPMC and broadcast rings) for IPC between processes.
 
 ## Websites
 
